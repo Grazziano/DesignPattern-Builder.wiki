@@ -21,3 +21,11 @@
 
 ![Representação gráfica do builder](https://arquivo.devmedia.com.br/revistas/easynet/imagens/37/3/image002.png)
 ### Na figura acima temos uma representação gráfica com relação ao padrão Builder.
+
+# Vantagens
+* Permite variar a representação interna de um produto;
+* Encapsula o código entre construção e representação;
+* Provê controle durante o processo de construção.
+
+# Desvantagens
+* Requer criar um concrete builder específico para cada instância diferente do produto.
