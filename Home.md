@@ -6,17 +6,17 @@
 
 ### Isso significa que o padrão tem como objetivo simplificar a construção de objetos sem que precisemos conhecer os detalhes dessa construção.
 
-## Contém os seguintes elementos:
+# Contém os seguintes elementos:
 ### Director — constrói um objeto utilizando a interface do builder;
 ### Builder — especifica uma interface para um construtor de partes do objeto-produto;
 ### Concrete builder — define uma implementação da interface builder, mantém a representação que cria e fornece interface para recuperação do produto;
 ### product — o objeto complexo acabado de construir. Inclui classes que definem as partes constituintes.
 
-## GoF
+# GoF
 ### GoF (Gang of Four ou Gangue dos quatro) que é composta por Erich Gamma, Richard Helm, Ralph Johson e John Vlissides;
 ### Definiram o termo que é conhecido hoje como “Design pattern”;
 
-## Aplicabilidade
+# Aplicabilidade
 ### Utilize quando você precisa separar a criação de um objeto complexo das partes que o constituem e como elas se combinam. Outro caso é quando o processo de construção precisa permitir diferentes formas de representação do objeto construído.
 
 ![Representação gráfica do builder](https://arquivo.devmedia.com.br/revistas/easynet/imagens/37/3/image002.png)
