@@ -18,3 +18,5 @@
 
 ## Aplicabilidade
 ### Utilize quando você precisa separar a criação de um objeto complexo das partes que o constituem e como elas se combinam. Outro caso é quando o processo de construção precisa permitir diferentes formas de representação do objeto construído.
+
+![Representação gráfica do builder](https://arquivo.devmedia.com.br/revistas/easynet/imagens/37/3/image002.png)
